@@ -1,0 +1,8 @@
+¿Por qué es importante que las comunidades puedan registrar 
+y consultar reportes o incidencias en una plataforma tecnológica?
+Es importante porque permite registrar, organizar y consultar
+las incidencias de manera eficiente, facilitando el seguimiento
+de los problemas reportados por los ciudadanos. Además, mejora
+la comunicación entre la comunidad y las autoridades, promueve la 
+transparencia y ayuda a tomar decisiones más rápidas para resolver 
+las necesidades del entorno.

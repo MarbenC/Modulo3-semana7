@@ -1,0 +1,11 @@
+Ejemplo 1:
+{
+  "tipo": "Convivencia ciudadana",
+  "descripcion": "exceso de ruido por parte de algunos vecinos."
+}
+
+Ejemplo 2:
+{
+  "tipo": "Ambiente",
+  "descripcion": "Contaminación en zona verde."
+}
